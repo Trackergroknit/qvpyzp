@@ -1,0 +1,9 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+akshare>=1.16.0
+baostock>=0.8.9
+dash>=2.17.0
+numpy>=1.26.0
+pandas>=2.1.0
+plotly>=5.22.0
+scikit-learn>=1.4.0
+tushare>=1.4.0
